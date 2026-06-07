@@ -1,0 +1,41 @@
+# Virtual environment
+backend/.venv/
+.venv/
+venv/
+ENV/
+
+# Python Cache
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables (Crucial for API keys security)
+backend/.env
+.env
+
+# Local RAG storage directories
+backend/storage/
+backend/test_storage/
+storage/
+test_storage/
+
+# Node dependencies
+frontend/node_modules/
+node_modules/
+
+# Frontend builds
+frontend/dist/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
